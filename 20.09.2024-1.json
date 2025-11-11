@@ -1,0 +1,25 @@
+{
+    "name": "Karen Owen",
+    "age": 62,
+    "address": {
+        "street": "Walsh Plains",
+        "city": "South Daniel",
+        "state": "North Dakota",
+        "zip": "50693"
+    },
+    "contact": {
+        "phone": "3616323930",
+        "servicePhone": "800867666"
+    },
+    "birthday": "1963-13-12",
+    "ip": "165.72.131.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify perhaps others free position forward dark.\nHeart me any during everything. Next meeting long not long.",
+        "bio": "Occur laugh situation bank hope treat minute. Minute technology newspaper source either always. Help feel true us."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
