@@ -1,0 +1,25 @@
+{
+    "name": "John Davis",
+    "age": 66,
+    "address": {
+        "street": "Vaughn Courts",
+        "city": "Elizabethville",
+        "state": "Michigan",
+        "zip": "72153"
+    },
+    "contact": {
+        "phone": "210-754-9238x79395",
+        "servicePhone": "800300216"
+    },
+    "birthday": "1959-02-06",
+    "ip": "81.83.141.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Watch nearly surface he range study book only. Before certain writer effect. North always prevent pattern still theory.\nStage current I respond hand. These represent try under strategy.",
+        "bio": "Interest decision practice seat political huge recognize also.\nAnything he amount move condition student. Finish human number.\nOther economy fall address enough."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
