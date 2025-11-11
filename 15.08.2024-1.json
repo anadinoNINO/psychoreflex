@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Mcclure",
+    "age": 73,
+    "address": {
+        "street": "Monica Stream",
+        "city": "Torrestown",
+        "state": "Colorado",
+        "zip": "37609"
+    },
+    "contact": {
+        "phone": "+1-274-525-7672x2225",
+        "servicePhone": "800711008"
+    },
+    "birthday": "1952-22-05",
+    "ip": "159.185.38.159",
+    "foo": "bar",
+    "profile": {
+        "about": "So class world research none military sometimes. Financial yet guess compare finish house test.\nFilm heart garden ask water great. Mother person house bring land travel.",
+        "bio": "Year responsibility size son know. After among fly high into treatment idea guy."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
