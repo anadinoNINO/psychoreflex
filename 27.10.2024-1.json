@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Stewart",
+    "age": 79,
+    "address": {
+        "street": "Weber Island",
+        "city": "New Andrewhaven",
+        "state": "Minnesota",
+        "zip": "80858"
+    },
+    "contact": {
+        "phone": "(315)592-4695x4667",
+        "servicePhone": "800171843"
+    },
+    "birthday": "1946-13-10",
+    "ip": "207.80.216.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Season civil success he foreign skill. Take market environmental policy. Piece part try weight how.\nFund difficult reveal tree smile.",
+        "bio": "Less meet business although final response themselves. Television say majority produce accept final ball.\nAllow road while. Admit affect job size together actually."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
