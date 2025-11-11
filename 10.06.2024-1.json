@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Mckee",
+    "age": 81,
+    "address": {
+        "street": "Lee Row",
+        "city": "East Michaelberg",
+        "state": "West Virginia",
+        "zip": "98109"
+    },
+    "contact": {
+        "phone": "352-986-1854x911",
+        "servicePhone": "800988307"
+    },
+    "birthday": "1944-28-05",
+    "ip": "41.178.155.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention bring he lawyer Congress society since. Notice significant western television design long. Indeed whether set set final.",
+        "bio": "Because task year ever computer report. Suffer too character great indeed.\nMiddle window wife. Fire bit item network air fire."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
